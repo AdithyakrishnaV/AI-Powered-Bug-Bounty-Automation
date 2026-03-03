@@ -110,8 +110,8 @@ Both require **no credit card** to sign up. The tool auto-selects the right mode
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/yourusername/bb-god.git
-cd bb-god
+git clone https://github.com/AdithyakrishnaV/AI-Powered-Bug-Bounty-Automation.git
+cd AI-Powered-Bug-Bounty-Automation
 ```
 
 ### 2. Run setup (installs everything)
