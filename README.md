@@ -136,7 +136,7 @@ GEMINI_API_KEY=AIza_your_key_here
 
 # Source and run
 source .env
-python3 bb_god_online.py target.com
+python3 bb_automation.py target.com
 ```
 ### or
 ```
@@ -150,7 +150,7 @@ source venv/bin/activate
 
 ./setup.sh
 
-python3 bb_god_online.py
+python3 bb_automation.py
 
 ```
 ---
@@ -222,8 +222,8 @@ The AI **remembers everything from the scan** — all subdomains, tech stack, nu
 ## 📁 Project Structure
 
 ```
-bb-god/
-├── bb_god_online.py      # Main hunt engine
+AI-Powered-Bug-Bounty-Automation/
+├── bb_automation.py     # Main hunt engine
 ├── setup.sh              # One-shot tool installer
 ├── .env                  # Your API keys (gitignored)
 ├── .gitignore
@@ -235,7 +235,7 @@ bb-god/
 
 ## ⚙️ Configuration
 
-You can customize behavior at the top of `bb_god_online.py`:
+You can customize behavior at the top of `bb_automation.py`:
 
 ```python
 # Change AI aggression/focus
